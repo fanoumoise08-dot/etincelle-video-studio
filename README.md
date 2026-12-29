@@ -12,6 +12,7 @@ Aucune vidéo, voix off ou idée saisie n’est envoyée au serveur. Le téléch
 
 ## Attribution
 
-La voix est fournie par eSpeak NG et son port navigateur espeakng.js, sous GPL-3.0. Code, données de voix et licence sont dans `vendor/`. Projet source : https://github.com/steveseguin/espeakng.js
+La voix est fournie par eSpeak NG et son port navigateur espeakng.js, sous GPL-3.0. Code et données de voix sont fournis par les fichiers espeakng-* à la racine. Projet source : https://github.com/steveseguin/espeakng.js
 
 L’assemblage utilise Mediabunny (MPL-2.0), chargé depuis jsDelivr lors de l’export. Projet source : https://github.com/Vanilagy/mediabunny
+
